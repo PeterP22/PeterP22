@@ -1,6 +1,6 @@
 # Hi, I'm Peter
 
-I'm a forward deployed engineer. I work with AI every day. It's the skill I'm trying to master, and I love doing it.
+I'm a forward deployed engineer. I work with AI every day.
 
 ## What I'm working on
 
