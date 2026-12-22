@@ -12,6 +12,12 @@ The hard part is trusting what comes back. I think of it as layers. Cheap automa
 
 Most of what's here is about checking whether an AI system actually works. I share the tests and the numbers, and I write down what didn't work as well as what did.
 
+## Favourite quote
+
+> "Keep going."
+
+You never know when you're about to strike gold, and it'd be a shame to put the shovel down one swing early. It's a big philosophy for me. Even in times of despair and peril, you have to find a way to keep going.
+
 ## Get in touch
 
 All my links are on [my Linktree](https://linktr.ee/peterpreketes).
